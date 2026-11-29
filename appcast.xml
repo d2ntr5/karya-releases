@@ -3,10 +3,10 @@
   <channel>
     <title>Karya for MZC</title>
     <item>
-      <title>Karya for MZC 1.0.1</title>
-      <pubDate>Sun, 29 Nov 2026 05:30:54 +0000</pubDate>
-      <sparkle:version>753</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Karya for MZC 1.0.2</title>
+      <pubDate>Sun, 29 Nov 2026 06:00:07 +0000</pubDate>
+      <sparkle:version>758</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>
 .v { margin: 0 0 12px; }
@@ -19,8 +19,8 @@
 .sparkle-installed-version > :not(.cut) { display: none; }
 .sparkle-installed-version .cut { display: block; }
 .sparkle-installed-version ~ .v { display: none; }
-</style><section class="v" data-sparkle-version="753"><h4>v1.0.1 <span class="tag">설치할 버전</span> <small>2026. 11. 29.</small></h4><ul><li>맥: 원본 Karya를 쓰던 맥은 앱 안 업데이트 한 번으로 Karya for MZC로 바뀝니다. 카드 · 캘린더 · 프로필 · 받아 둔 WorkType 목록 · Jira 토큰 · AI 키 · 화면 설정을 그대로 가져옵니다(원본 폴더는 지우지 않음). Google은 MZC용 로그인 설정이 들어오면 다시 연결합니다.</li><li>맥: 앱 이름이 「Karya for MZC」로 바뀌고 아이콘이 짙은 청록이 됩니다. 앞으로의 업데이트도 앱 안에서 받습니다.</li><li>휴가 · 연차 분류는 이 맥에서 이미 분류 · 보낸 휴가 카드의 WorkType을 그대로 씁니다.</li></ul><div class="cut">v1.0.1 (지금 버전) 이전 내용은 보여 주지 않습니다.</div></section><section class="v"><h4>v1.0.0</h4><ul><li>Karya for MZC 첫 판: 원본 Karya 0.1.143의 기능 그대로, MZC 사내 전용(회사 WorkType 목록 · 명세, 휴가 · 연차 분류 포함).</li><li>이름 · 아이콘 · 데이터 · 로그 폴더 · 키체인이 원본 Karya와 따로라 한 기기에 함께 설치해도 섞이지 않습니다.</li><li>맥 직접판 · 윈도우판은 비공개 저장소 Release로만 나눠 줍니다. 앱 안 자동 업데이트는 없습니다.</li><li>원본 Karya에서 옮기기: 원본에서 내보내기(.karya) → 여기서 가져오기 › 교체. Jira 토큰 · AI 키 · Google 연결은 다시 넣습니다.</li></ul><div class="cut">v1.0.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</div></section>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/d2ntr5/karya-mzc-releases/main/releases/Karya-for-MZC-1.0.1.zip" length="9245853" type="application/octet-stream" sparkle:edSignature="sJr/FQK/mqC76NyKJS+qWDvYDUBboVQQJ+si/Qi8t4TQ/RI6aJvXDq8Hb5yzcaNVLMpO+nASbdt4by1eC9RcDw=="/>
+</style><section class="v" data-sparkle-version="758"><h4>v1.0.2 <span class="tag">설치할 버전</span> <small>2026. 11. 29.</small></h4><ul><li>맥: 원본 Karya에서 연결해 둔 Google(캘린더 · 메일)을 그대로 씁니다. 1.0.1에서 「설정 필요」로 보이던 것을 고쳤습니다 — 다시 연결하지 않아도 됩니다.</li></ul><div class="cut">v1.0.2 (지금 버전) 이전 내용은 보여 주지 않습니다.</div></section><section class="v" data-sparkle-version="753"><h4>v1.0.1 <small>2026. 11. 29.</small></h4><ul><li>맥: 원본 Karya를 쓰던 맥은 앱 안 업데이트 한 번으로 Karya for MZC로 바뀝니다. 카드 · 캘린더 · 프로필 · 받아 둔 WorkType 목록 · Jira 토큰 · AI 키 · 화면 설정을 그대로 가져옵니다(원본 폴더는 지우지 않음). Google은 MZC용 로그인 설정이 들어오면 다시 연결합니다.</li><li>맥: 앱 이름이 「Karya for MZC」로 바뀌고 아이콘이 짙은 청록이 됩니다. 앞으로의 업데이트도 앱 안에서 받습니다.</li><li>휴가 · 연차 분류는 이 맥에서 이미 분류 · 보낸 휴가 카드의 WorkType을 그대로 씁니다.</li></ul><div class="cut">v1.0.1 (지금 버전) 이전 내용은 보여 주지 않습니다.</div></section><section class="v"><h4>v1.0.0</h4><ul><li>Karya for MZC 첫 판: 원본 Karya 0.1.143의 기능 그대로, MZC 사내 전용(회사 WorkType 목록 · 명세, 휴가 · 연차 분류 포함).</li><li>이름 · 아이콘 · 데이터 · 로그 폴더 · 키체인이 원본 Karya와 따로라 한 기기에 함께 설치해도 섞이지 않습니다.</li><li>맥 직접판 · 윈도우판은 비공개 저장소 Release로만 나눠 줍니다. 앱 안 자동 업데이트는 없습니다.</li><li>원본 Karya에서 옮기기: 원본에서 내보내기(.karya) → 여기서 가져오기 › 교체. Jira 토큰 · AI 키 · Google 연결은 다시 넣습니다.</li></ul><div class="cut">v1.0.0 (지금 버전) 이전 내용은 보여 주지 않습니다.</div></section>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/d2ntr5/karya-mzc-releases/main/releases/Karya-for-MZC-1.0.2.zip" length="9257549" type="application/octet-stream" sparkle:edSignature="DmuysPrDtNaBXsWJeaiDvjzFEgA5Z4qu/SAVvcnNiUhxJxyHrMNltA+Lda++1nbtPYRm5yjy0/85gUJ6nQixDg=="/>
     </item>
   </channel>
 </rss>
